@@ -27,9 +27,9 @@ library(urca)         ## For UR tests
 # library(uroot) ## For UR test
 library(FinTS)      ## For ArchTest (from RForge)
 
-source("/Users/leonardomichi/Desktop/statistica economica/script/TSA-Useful-Functions.R")
-source("/Users/leonardomichi/Desktop/statistica economica/script/CalendarEffects-Student-Functions.R")
-source("/Users/leonardomichi/Desktop/statistica economica/script/TSA-Predict-Student-Functions.R")
+source("TSA-Useful-Functions.R")
+source("CalendarEffects-Student-Functions.R")
+source("TSA-Predict-Student-Functions.R")
 
 
 ################################################################################
@@ -37,7 +37,7 @@ source("/Users/leonardomichi/Desktop/statistica economica/script/TSA-Predict-Stu
 ################################################################################
 
 #### Settings
-file.data <- "/Users/leonardomichi/Desktop/Michi/_Renewable_Energy_Production_and_Consumption_by_Source.xlsx"
+file.data <- "_Renewable_Energy_Production_and_Consumption_by_Source.xlsx"
 var <- "Total Renewable Energy Production"
 name <- var
 unit <- "Trillion Btu"

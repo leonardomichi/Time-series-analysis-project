@@ -36,8 +36,8 @@ library(xts)      ## For time stamps
 library(quantmod) ## For downloading data
 
 #### Functions
-source("/Users/leonardomichi/Desktop/statistica economica/script/TSA-Predict-Student-Functions.R")
-source("/Users/leonardomichi/Desktop/statistica economica/script/TSA-Finance-Functions.R")
+source("TSA-Predict-Student-Functions.R")
+source("TSA-Finance-Functions.R")
 
 
 ################################################################################
@@ -64,7 +64,7 @@ source("/Users/leonardomichi/Desktop/statistica economica/script/TSA-Finance-Fun
 ################################################################################
 
 #### Data
-file.data <- "/Users/leonardomichi/Desktop/statistica economica/data/G.MI-2.csv"
+file.data <- "G.MI-2.csv"
 
 
 ################################################################################
